@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Benny Enterprise | Home, Kitchen & Ladies' Fashion</title>
+<meta name="description" content="Kitchenware, home appliances, nightwear, panties and ladies' bags. Nationwide delivery from Agona-Swedru.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#16130f;--gold:#b08d57;--cream:#faf7f2;--sand:#efe8dc;--mute:#7a7266;--line:#e4dccd}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,sans-serif;color:var(--ink);background:var(--cream);line-height:1.55}
+h1,h2,h3,.logo{font-family:'Cormorant Garamond',serif;font-weight:600}
+a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}
+.wrap{max-width:1180px;margin:auto;padding:0 20px}
+header{position:sticky;top:0;z-index:50;background:rgba(250,247,242,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font-size:26px;letter-spacing:.08em}.logo span{color:var(--gold)}
+nav a{margin-left:26px;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+nav a:hover{color:var(--gold)}
+.cartbtn{background:var(--ink);color:#fff;border:0;border-radius:30px;padding:9px 18px;font-size:13px;margin-left:24px}
+.menu{display:none;background:none;border:0;font-size:26px}
+.btn{display:inline-block;background:var(--ink);color:#fff;border:1px solid var(--ink);padding:14px 30px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;transition:.25s}
+.btn:hover{background:var(--gold);border-color:var(--gold)}.btn.ghost{background:transparent;color:var(--ink)}.btn.ghost:hover{color:#fff}
+.hero{min-height:82vh;display:flex;align-items:center;color:#fff;background:linear-gradient(90deg,rgba(15,12,8,.72),rgba(15,12,8,.2)),url(https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1800&q=80) center/cover,#3a3025}
+.hero h1{font-size:clamp(40px,7vw,78px);line-height:1.05;max-width:700px}
+.hero p{max-width:480px;margin:18px 0 30px;font-weight:300;font-size:17px}
+.eyebrow{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin-bottom:14px}
+section{padding:72px 0}.title{text-align:center;margin-bottom:40px}.title h2{font-size:40px}
+.cats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.cat{position:relative;aspect-ratio:3/4;overflow:hidden;background:var(--sand);display:flex;align-items:flex-end;color:#fff;cursor:pointer}
+.cat img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:.6s}.cat:hover img{transform:scale(1.07)}
+.cat div{position:relative;width:100%;padding:20px;background:linear-gradient(transparent,rgba(0,0,0,.7))}.cat h3{font-size:24px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:26px}
+.card{cursor:pointer}.pimg{aspect-ratio:4/5;background:var(--sand);overflow:hidden;position:relative}
+.pimg img{width:100%;height:100%;object-fit:cover;transition:.5s}.card:hover img{transform:scale(1.05)}
+.tag{position:absolute;top:10px;left:10px;background:#fff;font-size:10px;letter-spacing:.14em;text-transform:uppercase;padding:4px 9px}
+.card h3{font-family:Inter;font-size:15px;font-weight:500;margin-top:12px}.price{color:var(--mute);font-size:14px}
+.stars{color:var(--gold);letter-spacing:2px;font-size:13px}
+.feat{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;text-align:center}
+.feat div{padding:30px;border:1px solid var(--line);background:#fff}.feat b{display:block;font-family:'Cormorant Garamond';font-size:22px;margin:6px 0}
+.feat p{color:var(--mute);font-size:14px}
+.filters{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-bottom:34px}
+.filters button,.filters select,.filters input{border:1px solid var(--line);background:#fff;padding:9px 18px;font-size:13px;border-radius:30px}
+.filters button.on{background:var(--ink);color:#fff}
+.detail{display:grid;grid-template-columns:1fr 1fr;gap:50px;padding-top:30px}
+.detail .pimg{aspect-ratio:1/1.1}.detail h1{font-size:42px}
+.opts{margin:18px 0}.opts label{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);display:block;margin-bottom:8px}
+.chips button{border:1px solid var(--line);background:#fff;padding:8px 16px;margin:0 6px 6px 0}.chips button.on{border-color:var(--ink);background:var(--ink);color:#fff}
+.qty{display:inline-flex;border:1px solid var(--line);background:#fff}.qty button{border:0;background:none;width:38px;height:40px;font-size:18px}.qty span{width:36px;text-align:center;line-height:40px}
+.review{border-bottom:1px solid var(--line);padding:16px 0}.review small{color:var(--mute)}
+form.box,.box{background:#fff;border:1px solid var(--line);padding:26px}
+input,textarea,select.f{width:100%;border:1px solid var(--line);padding:12px;margin:6px 0 14px;font:inherit;background:#fff}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.crow{display:grid;grid-template-columns:90px 1fr auto;gap:16px;padding:16px 0;border-bottom:1px solid var(--line);align-items:center}
+.crow img{width:90px;height:100px;object-fit:cover;background:var(--sand)}
+.x{background:none;border:0;color:var(--mute);font-size:12px;text-decoration:underline}
+.two{display:grid;grid-template-columns:1.6fr 1fr;gap:34px}
+.sum div{display:flex;justify-content:space-between;padding:6px 0}.sum .t{border-top:1px solid var(--line);margin-top:8px;padding-top:12px;font-weight:600;font-size:18px}
+.testi{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.testi .box p{font-style:italic;margin:10px 0}
+footer{background:var(--ink);color:#cfc7b8;padding:56px 0 30px;font-size:14px}
+footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px}footer h4{color:#fff;margin-bottom:10px;font-weight:500}footer a{display:block;margin:6px 0}
+.wa{position:fixed;right:18px;bottom:18px;z-index:60;background:#25d366;width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 20px rgba(0,0,0,.3)}
+.wa svg{width:32px;height:32px;fill:#fff}
+.toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:12px 22px;border-radius:30px;font-size:14px;opacity:0;transition:.3s;z-index:80;pointer-events:none}.toast.show{opacity:1}
+.empty{text-align:center;padding:60px 0;color:var(--mute)}
+@media(max-width:900px){.cats,.grid{grid-template-columns:repeat(2,1fr)}.detail,.two,.feat,.testi,footer .cols{grid-template-columns:1fr}.detail h1{font-size:34px}}
+@media(max-width:720px){.menu{display:block}nav{display:none;position:absolute;top:68px;left:0;right:0;background:var(--cream);padding:10px 20px 20px;border-bottom:1px solid var(--line)}nav.open{display:block}nav a{display:block;margin:0;padding:12px 0}.cartbtn{margin-left:0}.row{grid-template-columns:1fr}section{padding:50px 0}.grid{gap:14px}}
+</style></head><body>
+<header><div class="wrap nav"><a href="#/" class="logo">BENNY<span> ENTERPRISE</span></a>
+<nav id="nav"><a href="#/shop">Shop</a><a href="#/shop/Kitchenware">Kitchen</a><a href="#/shop/Home Appliances">Appliances</a><a href="#/shop/Nightwear">Nightwear</a><a href="#/shop/Ladies' Bags">Bags</a></nav>
+<div><button class="cartbtn" onclick="location.hash='#/cart'">Cart (<span id="cc">0</span>)</button><button class="menu" onclick="nav.classList.toggle('open')" aria-label="Menu">&#9776;</button></div></div></header>
+<main id="app"></main>
+<footer><div class="wrap"><div class="cols"><div><div class="logo" style="color:#fff;font-size:24px">BENNY ENTERPRISE</div><p style="margin-top:10px;max-width:340px">Quality kitchenware, home appliances, nightwear, panties and ladies' bags. Delivered nationwide.</p></div>
+<div><h4>Shop</h4><a href="#/shop/Kitchenware">Kitchenware</a><a href="#/shop/Home Appliances">Home Appliances</a><a href="#/shop/Nightwear">Nightwear</a><a href="#/shop/Panties">Panties</a><a href="#/shop/Ladies' Bags">Ladies' Bags</a></div>
+<div><h4>Contact</h4><p>Agona-Swedru, Ghana</p><a href="tel:0557818869">0557 818 869</a><a href="https://wa.me/233557818869" target="_blank" rel="noopener">WhatsApp us</a></div></div>
+<p style="margin-top:34px;font-size:12px;opacity:.6">&copy; <span id="yr"></span> Benny Enterprise. All rights reserved.</p></div></footer>
+<a class="wa" id="wa" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.8 14.2c-.2.7-1.4 1.3-1.9 1.4-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5-4.5-.1-.2-1.2-1.6-1.2-3s.8-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2 1.3 2.3 1.5.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.1.1.6-.1 1.3z"/></svg></a>
+<div class="toast" id="toast"></div>
+<script>
+const WA='233557818869',DELIVERY=30,FREE=500;
+const U=id=>`https://images.unsplash.com/${id}?w=800&q=80&auto=format&fit=crop`;
+const P=[
+{id:1,n:'Non-Stick Cookware Set (7 pcs)',c:'Kitchenware',p:520,img:'photo-1584990347449-a5d9f800a783',d:'A seven-piece granite-coated set with cool-touch handles. Even heat, easy cleaning and built for everyday family cooking.',o:['Black','Cream'],tag:'Best Seller'},
+{id:2,n:'Stainless Steel Dinner Set',c:'Kitchenware',p:390,img:'photo-1556909114-f6e7ad7d3136',d:'Elegant dinnerware for the table you are proud of. Durable, rust-resistant and dishwasher safe.',o:['Silver','Gold']},
+{id:3,n:'Glass Food Storage Containers',c:'Kitchenware',p:180,img:'photo-1584269600464-37b1b58a9fe7',d:'Airtight borosilicate glass containers with snap lids. Microwave, oven and freezer safe.',o:['Set of 6','Set of 10']},
+{id:4,n:'Electric Blender 1.5L',c:'Home Appliances',p:450,img:'photo-1570222094114-d054a817e56b',d:'A powerful 600W blender for smoothies, soups and sauces with stainless blades and a shatter-resistant jug.',o:['White','Black'],tag:'New'},
+{id:5,n:'Electric Kettle 2L',c:'Home Appliances',p:210,img:'photo-1594213114663-d94db9b17125',d:'Fast-boil stainless kettle with auto shut-off and boil-dry protection.',o:['Silver','Black']},
+{id:6,n:'Air Fryer 5L Digital',c:'Home Appliances',p:980,img:'photo-1648569883125-d01a9ac09a4a',d:'Cook crisp meals with little oil. Digital panel, timer and adjustable temperature.',o:['Black'],tag:'Popular'},
+{id:7,n:'Satin Nightdress',c:'Nightwear',p:160,img:'photo-1617331721458-bd3bd3f9c7d8',d:'Silky satin nightdress with delicate lace trim. Soft, breathable and beautifully draped.',o:['Champagne','Blush','Black'],s:['S','M','L','XL'],tag:'Best Seller'},
+{id:8,n:'Two-Piece Pyjama Set',c:'Nightwear',p:190,img:'photo-1631947430066-48c30d57b943',d:'Relaxed button-up top with matching trousers in a luxurious soft fabric.',o:['Ivory','Navy','Rose'],s:['S','M','L','XL']},
+{id:9,n:'Silk Robe',c:'Nightwear',p:240,img:'photo-1564584217132-2271feaeb3c5',d:'A flowing robe with belt and pockets. Lounge in comfort and style.',o:['Wine','Champagne'],s:['M','L','XL'],tag:'New'},
+{id:10,n:'Cotton Comfort Panties (5-pack)',c:'Panties',p:110,img:'photo-1582533561751-ef6f6ab93a2e',d:'Soft, breathable cotton with a seamless fit for all-day comfort.',o:['Assorted','Nude','Black'],s:['S','M','L','XL','XXL']},
+{id:11,n:'Lace Panties (3-pack)',c:'Panties',p:95,img:'photo-1594633312681-425c7b97ccd1',d:'Delicate lace with a smooth edge and a flattering fit.',o:['Assorted','Black'],s:['S','M','L','XL']},
+{id:12,n:'Structured Leather Handbag',c:'Ladies\' Bags',p:420,img:'photo-1584917865442-de89df76afd3',d:'A polished structured tote with gold-tone hardware, inner zip pocket and detachable strap.',o:['Tan','Black','Cream'],tag:'Best Seller'},
+{id:13,n:'Mini Crossbody Bag',c:'Ladies\' Bags',p:260,img:'photo-1590874103328-eac38a683ce7',d:'A compact evening bag with an adjustable chain strap, easy to carry from day to night.',o:['Black','Burgundy','Gold']},
+{id:14,n:'Everyday Shoulder Bag',c:'Ladies\' Bags',p:310,img:'photo-1548036328-c9fa89d128fa',d:'A roomy shoulder bag for work and weekends, with a magnetic closure and soft lining.',o:['Camel','Black'],tag:'New'}
+];
+const CATIMG={'Kitchenware':'photo-1556909114-f6e7ad7d3136','Home Appliances':'photo-1570222094114-d054a817e56b','Nightwear':'photo-1617331721458-bd3bd3f9c7d8','Ladies\' Bags':'photo-1584917865442-de89df76afd3','Panties':'photo-1582533561751-ef6f6ab93a2e'};
+const CATS=['Kitchenware','Home Appliances','Nightwear','Panties',"Ladies' Bags"];
+const seedRev={1:[['Akosua','Great quality, delivery to Kumasi was quick.',5],['Mr. Mensah','Worth the price.',4]],7:[['Efua','So soft and fits perfectly.',5]],12:[['Abena','Looks even better in person.',5]],4:[['Kojo','Blends everything smoothly.',5]]};
+const $=s=>document.querySelector(s),app=$('#app');
+const ls=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}};
+let cart=ls('benny_cart',[]),revs=ls('benny_revs',{});
+const money=n=>'GH₵ '+n.toLocaleString('en-GH',{minimumFractionDigits:2,maximumFractionDigits:2});
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const img=(p,cls='')=>`<img loading="lazy" src="${U(p.img)}" alt="${esc(p.n)}" onerror="this.style.display='none'">`;
+const allRev=id=>[...(seedRev[id]||[]).map(r=>({name:r[0],text:r[1],rating:r[2]})),...(revs[id]||[])];
+const avg=id=>{const r=allRev(id);return r.length?r.reduce((a,b)=>a+b.rating,0)/r.length:0};
+const stars=n=>'★'.repeat(Math.round(n))+'☆'.repeat(5-Math.round(n));
+const save=()=>{localStorage.setItem('benny_cart',JSON.stringify(cart));$('#cc').textContent=cart.reduce((a,b)=>a+b.q,0)};
+function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),1800)}
+function card(p){const a=avg(p.id);return `<div class="card" onclick="location.hash='#/product/${p.id}'"><div class="pimg">${img(p)}${p.tag?`<span class="tag">${p.tag}</span>`:''}</div><h3>${esc(p.n)}</h3><div class="price">${money(p.p)}</div>${a?`<div class="stars">${stars(a)}</div>`:''}</div>`}
+function home(){const f=P.filter(p=>p.tag).slice(0,8);
+app.innerHTML=`<div class="hero"><div class="wrap"><div class="eyebrow">Benny Enterprise · Agona-Swedru</div><h1>Elegance for your home and wardrobe</h1><p>Premium kitchenware, home appliances, nightwear, panties and ladies' bags, delivered nationwide.</p><a class="btn" href="#/shop">Shop the collection</a> <a class="btn ghost" style="color:#fff;border-color:#fff" href="https://wa.me/${WA}" target="_blank">Order on WhatsApp</a></div></div>
+<section><div class="wrap"><div class="title"><div class="eyebrow">Browse</div><h2>Shop by category</h2></div><div class="cats">${CATS.slice(0,4).map(c=>`<div class="cat" onclick="location.hash='#/shop/${c}'"><img loading="lazy" src="${U(CATIMG[c])}" onerror="this.style.display='none'"><div><h3>${c}</h3></div></div>`).join('')}</div></div></section>
+<section style="background:#fff"><div class="wrap"><div class="title"><div class="eyebrow">Curated</div><h2>Featured pieces</h2></div><div class="grid">${f.map(card).join('')}</div></div></section>
+<section><div class="wrap"><div class="feat"><div>🚚<b>Nationwide Delivery</b><p>We deliver to every region in Ghana from Agona-Swedru.</p></div><div>💬<b>Order Your Way</b><p>Checkout online or chat with us directly on WhatsApp.</p></div><div>✨<b>Quality Assured</b><p>Carefully selected products for lasting value.</p></div></div></div></section>
+<section style="background:var(--sand)"><div class="wrap"><div class="title"><div class="eyebrow">Reviews</div><h2>Loved by our customers</h2></div><div class="testi">${[['Akosua','Kumasi','The cookware set is beautiful and arrived in two days.',5],['Efua','Accra','My nightdress is so soft. I have ordered a second one.',5],['Abena','Takoradi','The handbag looks like it cost double. Very happy.',5]].map(t=>`<div class="box"><div class="stars">${stars(t[3])}</div><p>“${t[2]}”</p><small>${t[0]}, ${t[1]}</small></div>`).join('')}</div></div></section>`}
+function shop(cat){const c=decodeURIComponent(cat||'');
+app.innerHTML=`<section><div class="wrap"><div class="title"><h2>${c||'All Products'}</h2></div><div class="filters"><button class="${!c?'on':''}" onclick="location.hash='#/shop'">All</button>${CATS.map(x=>`<button class="${x===c?'on':''}" onclick="location.hash='#/shop/${x}'">${x}</button>`).join('')}</div><div class="filters"><input id="q" placeholder="Search products" style="max-width:240px"><select id="so"><option value="">Sort</option><option value="a">Price: low to high</option><option value="d">Price: high to low</option></select></div><div class="grid" id="g"></div></div></section>`;
+const draw=()=>{let l=P.filter(p=>(!c||p.c===c)&&p.n.toLowerCase().includes($('#q').value.toLowerCase()));const s=$('#so').value;if(s)l.sort((a,b)=>s==='a'?a.p-b.p:b.p-a.p);$('#g').innerHTML=l.length?l.map(card).join(''):'<div class="empty" style="grid-column:1/-1">No products found.</div>'};
+$('#q').oninput=draw;$('#so').onchange=draw;draw()}
+let sel={};
+function product(id){const p=P.find(x=>x.id==id);if(!p)return location.hash='#/shop';sel={o:p.o[0],s:p.s&&p.s[1]||(p.s&&p.s[0]),q:1};
+const a=avg(p.id),r=allRev(p.id),rel=P.filter(x=>x.c===p.c&&x.id!==p.id).slice(0,4);
+app.innerHTML=`<div class="wrap"><div class="detail"><div class="pimg">${img(p)}</div><div><div class="eyebrow">${p.c}</div><h1>${esc(p.n)}</h1><div class="stars" style="margin:8px 0">${a?stars(a)+' ('+r.length+' reviews)':'No reviews yet'}</div><h2 style="font-size:30px">${money(p.p)}</h2><p style="margin:14px 0;color:var(--mute)">${esc(p.d)}</p>
+<div class="opts"><label>Colour / Option</label><div class="chips" id="co">${p.o.map((o,i)=>`<button class="${i?'':'on'}" onclick="pick('o','${o}',this)">${o}</button>`).join('')}</div></div>
+${p.s?`<div class="opts"><label>Size</label><div class="chips" id="cs">${p.s.map(o=>`<button class="${o===sel.s?'on':''}" onclick="pick('s','${o}',this)">${o}</button>`).join('')}</div></div>`:''}
+<div class="opts"><label>Quantity</label><div class="qty"><button onclick="qd(-1)">−</button><span id="qv">1</span><button onclick="qd(1)">+</button></div></div>
+<button class="btn" onclick="add(${p.id})">Add to cart</button> <a class="btn ghost" target="_blank" href="https://wa.me/${WA}?text=${encodeURIComponent('Hello Benny Enterprise, I am interested in: '+p.n)}">Ask on WhatsApp</a>
+<p style="margin-top:18px;font-size:13px;color:var(--mute)">🚚 Nationwide delivery · Free delivery over ${money(FREE)}</p></div></div>
+<section style="padding-bottom:30px"><div class="title"><h2>Customer reviews</h2></div><div class="two"><div id="rl">${r.length?r.map(x=>`<div class="review"><div class="stars">${stars(x.rating)}</div><p>${esc(x.text)}</p><small>${esc(x.name)}</small></div>`).join(''):'<div class="empty">Be the first to review this product.</div>'}</div>
+<form class="box" onsubmit="return rev(event,${p.id})"><h3 style="font-size:24px">Write a review</h3><input name="n" placeholder="Your name" required maxlength="40"><select class="f" name="r"><option value="5">★★★★★ Excellent</option><option value="4">★★★★ Good</option><option value="3">★★★ Okay</option><option value="2">★★ Poor</option><option value="1">★ Bad</option></select><textarea name="t" rows="3" placeholder="Share your experience" required maxlength="400"></textarea><button class="btn" style="width:100%">Submit review</button></form></div></section>
+${rel.length?`<section style="padding-top:20px"><div class="title"><h2>You may also like</h2></div><div class="grid">${rel.map(card).join('')}</div></section>`:''}</div>`}
+function pick(k,v,b){sel[k]=v;[...b.parentNode.children].forEach(x=>x.classList.remove('on'));b.classList.add('on')}
+function qd(n){sel.q=Math.max(1,sel.q+n);$('#qv').textContent=sel.q}
+function add(id){const p=P.find(x=>x.id==id),k=[id,sel.o,sel.s].join('|'),e=cart.find(x=>x.k===k);e?e.q+=sel.q:cart.push({k,id,o:sel.o,s:sel.s,q:sel.q});save();toast('Added to cart')}
+function rev(e,id){e.preventDefault();const f=e.target;(revs[id]=revs[id]||[]).push({name:f.n.value.trim(),text:f.t.value.trim(),rating:+f.r.value});localStorage.setItem('benny_revs',JSON.stringify(revs));toast('Thank you for your review');product(id);return false}
+const sub=()=>cart.reduce((a,c)=>a+P.find(p=>p.id==c.id).p*c.q,0);
+const ship=()=>cart.length&&sub()<FREE?DELIVERY:0;
+function cartPage(){if(!cart.length){app.innerHTML=`<section><div class="wrap empty"><h2>Your cart is empty</h2><p style="margin:12px 0 24px">Discover something you will love.</p><a class="btn" href="#/shop">Continue shopping</a></div></section>`;return}
+app.innerHTML=`<section><div class="wrap"><div class="title"><h2>Shopping cart</h2></div><div class="two"><div>${cart.map((c,i)=>{const p=P.find(x=>x.id==c.id);return `<div class="crow"><img src="${U(p.img)}" alt="" onerror="this.style.visibility='hidden'"><div><b>${esc(p.n)}</b><div class="price">${c.o}${c.s?' · '+c.s:''}</div><div class="qty" style="margin:8px 0"><button onclick="cq(${i},-1)">−</button><span>${c.q}</span><button onclick="cq(${i},1)">+</button></div><br><button class="x" onclick="rm(${i})">Remove</button></div><b>${money(p.p*c.q)}</b></div>`}).join('')}</div>
+<div class="box sum"><h3 style="font-size:26px;margin-bottom:10px">Order summary</h3><div><span>Subtotal</span><span>${money(sub())}</span></div><div><span>Delivery</span><span>${ship()?money(ship()):'Free'}</span></div><div class="t"><span>Total</span><span>${money(sub()+ship())}</span></div><a class="btn" style="width:100%;text-align:center;margin-top:16px" href="#/checkout">Checkout</a></div></div></div></section>`}
+function cq(i,n){cart[i].q=Math.max(1,cart[i].q+n);save();cartPage()}
+function rm(i){cart.splice(i,1);save();cartPage()}
+function checkout(){if(!cart.length)return location.hash='#/cart';
+app.innerHTML=`<section><div class="wrap"><div class="title"><h2>Checkout</h2></div><div class="two"><form class="box" id="cf" onsubmit="return place(event)"><h3 style="font-size:24px">Delivery details</h3><div class="row"><div><input name="fn" placeholder="Full name" required></div><div><input name="ph" type="tel" placeholder="Phone number" required pattern="[0-9+ ]{9,15}"></div></div><input name="em" type="email" placeholder="Email (optional)"><div class="row"><div><select class="f" name="rg" required><option value="">Region</option>${['Greater Accra','Central','Ashanti','Eastern','Western','Western North','Volta','Oti','Northern','Savannah','North East','Upper East','Upper West','Bono','Bono East','Ahafo'].map(r=>`<option>${r}</option>`).join('')}</select></div><div><input name="ct" placeholder="Town / City" required></div></div><input name="ad" placeholder="Delivery address / landmark" required><textarea name="nt" rows="2" placeholder="Notes (optional)"></textarea>
+<h3 style="font-size:24px;margin:6px 0 10px">Payment</h3><label style="display:block;margin-bottom:8px"><input type="radio" name="pm" value="Pay on Delivery" checked style="width:auto;margin:0 8px 0 0"> Pay on delivery</label><label style="display:block;margin-bottom:8px"><input type="radio" name="pm" value="Mobile Money" style="width:auto;margin:0 8px 0 0"> Mobile Money (details confirmed on WhatsApp)</label><label style="display:block;margin-bottom:16px"><input type="radio" name="pm" value="Bank Transfer" style="width:auto;margin:0 8px 0 0"> Bank transfer (details confirmed on WhatsApp)</label><button class="btn" style="width:100%">Place order via WhatsApp</button></form>
+<div class="box sum"><h3 style="font-size:24px;margin-bottom:8px">Your order</h3>${cart.map(c=>{const p=P.find(x=>x.id==c.id);return `<div><span>${c.q} × ${esc(p.n)}</span><span>${money(p.p*c.q)}</span></div>`}).join('')}<div style="border-top:1px solid var(--line);margin-top:6px"><span>Delivery</span><span>${ship()?money(ship()):'Free'}</span></div><div class="t"><span>Total</span><span>${money(sub()+ship())}</span></div></div></div></div></section>`}
+function place(e){e.preventDefault();const f=new FormData(e.target),v=k=>f.get(k);const ref='BE'+Date.now().toString().slice(-6);
+const lines=cart.map(c=>{const p=P.find(x=>x.id==c.id);return `- ${c.q} x ${p.n} (${c.o}${c.s?', '+c.s:''}) = ${money(p.p*c.q)}`}).join('\n');
+const msg=`*New Order ${ref}*\n${lines}\n\nSubtotal: ${money(sub())}\nDelivery: ${ship()?money(ship()):'Free'}\n*Total: ${money(sub()+ship())}*\n\nName: ${v('fn')}\nPhone: ${v('ph')}\nRegion: ${v('rg')}\nTown: ${v('ct')}\nAddress: ${v('ad')}\nPayment: ${v('pm')}${v('nt')?'\nNotes: '+v('nt'):''}`;
+const orders=ls('benny_orders',[]);orders.push({ref,date:new Date().toISOString(),msg});localStorage.setItem('benny_orders',JSON.stringify(orders));
+const total=money(sub()+ship());cart=[];save();
+app.innerHTML=`<section><div class="wrap empty"><div style="font-size:48px">✅</div><h2>Order ${ref} ready</h2><p style="margin:12px 0 24px">Total ${total}. Tap below to send your order to Benny Enterprise on WhatsApp so we can confirm and arrange delivery.</p><a class="btn" id="sendwa" target="_blank" href="https://wa.me/${WA}?text=${encodeURIComponent(msg)}">Send order on WhatsApp</a></div></section>`;
+window.open(`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`,'_blank');return false}
+function route(){const h=location.hash.replace(/^#\/?/,'').split('/'),r=h[0]||'';window.scrollTo(0,0);nav.classList.remove('open');
+({'':home,shop:()=>shop(h.slice(1).join('/')),product:()=>product(h[1]),cart:cartPage,checkout}[r]||home)()}
+$('#wa').href=`https://wa.me/${WA}?text=${encodeURIComponent('Hello Benny Enterprise, I would like to make an enquiry.')}`;
+$('#yr').textContent=new Date().getFullYear();save();window.addEventListener('hashchange',route);route();
+</script></body></html>
